@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>US FDA 2020 %DV Rounding, Dual-Column & FASTER Act Guide</title>
+  <meta name="description" content="Reference US FDA 21 CFR 101.9 rounding rules, 2020 Daily Values, unrounded Dual-Column scaling simulator, and FASTER Act 9 major food allergens matrix.">
+  <link rel="canonical" href="https://nutrilabel.deepfundai.com/fda-2020-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="US FDA 2020 %DV Rounding, Dual-Column & FASTER Act Guide">
+  <meta property="og:description" content="Reference US FDA 21 CFR 101.9 rounding rules, 2020 Daily Values, unrounded Dual-Column scaling simulator, and FASTER Act 9 major food allergens matrix.">
+  <meta property="og:url" content="https://nutrilabel.deepfundai.com/fda-2020-guide/">
+  <meta property="og:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US FDA 2020 %DV Rounding, Dual-Column & FASTER Act Guide">
+  <meta name="twitter:description" content="Reference US FDA 21 CFR 101.9 rounding rules, 2020 Daily Values, unrounded Dual-Column scaling simulator, and FASTER Act 9 major food allergens matrix.">
+  <meta name="twitter:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/nutrilabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NutriLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://nutrilabel.deepfundai.com/fda-2020-guide/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Reference US FDA 21 CFR 101.9 rounding rules, 2020 Daily Values, unrounded Dual-Column scaling simulator, and FASTER Act 9 major food allergens matrix."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">NL</span>
+        <span>
+          <span class="brand-title">NutriLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 101.9 &amp; FASTER Act Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">Label Workbench</a>
+        <a class="nav-pill" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill active" href="../fda-2020-guide/">FDA 2020 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>US FDA 21 CFR 101.9 Rounding, Dual-Column &amp; FASTER Act Reference</h1>
+        <p>100% Client-Side · Complete 2020 %DV adult basis (2,000 kcal), exact rounding tiers, Dual-Column simulator &amp; 9 major food allergens.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">21 CFR 101.9(c)</span>
+        <span class="badge warn">FASTER Act · Sesame Mandatory</span>
+        <span class="badge neutral">FDA Jan 2025 Ed. 5 Update</span>
+      </div>
+    </section>
+
+    <div class="card">
+      <h2 class="card-title">1. Interactive FDA Rounding &amp; Dual-Column Simulator</h2>
+      <p class="muted-txt">Dual-Column (200%-300% RACC) scales <strong>unrounded</strong> per-serving inputs by Servings Per Container before applying FDA rounding rules independently.</p>
+      <div class="form-grid-3 mt-10">
+        <label class="field">Servings Per Container <input id="sim-spc" type="number" step="0.5" min="1" max="10" value="2.5"></label>
+        <label class="field">Raw Calories / Serving <input id="sim-cal" type="number" step="0.5" min="0" value="114"></label>
+        <label class="field">Raw Total Fat (g) <input id="sim-fat" type="number" step="0.1" min="0" value="0.4"></label>
+        <label class="field">Raw Cholesterol (mg) <input id="sim-chol" type="number" step="0.5" min="0" value="3"></label>
+        <label class="field">Raw Sodium (mg) <input id="sim-sod" type="number" step="1" min="0" value="103"></label>
+        <label class="field">Raw Dietary Fiber (g) <input id="sim-fib" type="number" step="0.1" min="0" value="0.7"></label>
+      </div>
+      <div class="table-wrap mt-10">
+        <table class="data-table">
+          <thead><tr><th>Nutrient</th><th>Unrounded / Serv</th><th>Col 1 (Per Serving)</th><th>Unrounded x Servings</th><th>Col 2 (Per Container)</th></tr></thead>
+          <tbody id="sim-results-body"></tbody>
+        </table>
+      </div>
+      <div class="chip-group mt-10">
+        <button type="button" id="btn-load-workbench" class="btn btn-primary">Load Dual-Column Sample into Workbench (Full State Reset)</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">2. 2020 US FDA Daily Values &amp; Exact Rounding Increments (21 CFR 101.9(c))</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Nutrient</th><th>2020 Daily Value (2,000 kcal)</th><th>Declared Rounding Increment</th><th>%DV Rule</th></tr></thead>
+          <tbody id="dv-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">3. FASTER Act 9 Major Food Allergens &amp; FDA Jan 2025 Edition 5 Guidance</h2>
+      <div id="coconut-note" class="status-line warn-banner"></div>
+      <div id="allergen-matrix" class="allergen-grid mt-10"></div>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+    <div>NutriLabel Local v1.0.1 · 100% Client-Side · Zero Recipe Upload · Zero Login · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-guide.mjs?v=1.0.1"></script>
+</body>
+</html>

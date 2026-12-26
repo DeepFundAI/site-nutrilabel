@@ -1,0 +1,12 @@
+{
+  "appName": "NutriLabel Local",
+  "version": "1.0.1",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "21 CFR 101.9 (US FDA 2020 Nutrition Facts)",
+    "FASTER Act (9 Major Food Allergens)"
+  ],
+  "disclaimer": "Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review."
+}

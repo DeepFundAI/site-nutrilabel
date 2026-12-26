@@ -1,0 +1,36 @@
+{
+  "regulation": "21 CFR 101.9(c) (US FDA 2020 Nutrition Facts)",
+  "population": "Adults and children 4 years of age and older",
+  "basisCalories": 2000,
+  "footnote": "* The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.",
+  "nutrients": [
+    { "key": "calories", "label": "Calories", "unit": "", "dv": null, "tier": "calories", "category": "energy" },
+    { "key": "totalFat", "label": "Total Fat", "unit": "g", "dv": 78, "tier": "fat", "category": "macro", "bold": true },
+    { "key": "satFat", "label": "Saturated Fat", "unit": "g", "dv": 20, "tier": "fat", "category": "macro", "indent": 1 },
+    { "key": "transFat", "label": "Trans Fat", "unit": "g", "dv": null, "tier": "fat", "category": "macro", "indent": 1, "italicPrefix": "Trans" },
+    { "key": "cholesterol", "label": "Cholesterol", "unit": "mg", "dv": 300, "tier": "cholesterol", "category": "macro", "bold": true },
+    { "key": "sodium", "label": "Sodium", "unit": "mg", "dv": 2300, "tier": "sodium", "category": "macro", "bold": true },
+    { "key": "totalCarb", "label": "Total Carbohydrate", "unit": "g", "dv": 275, "tier": "carbProtein", "category": "macro", "bold": true },
+    { "key": "dietaryFiber", "label": "Dietary Fiber", "unit": "g", "dv": 28, "tier": "carbProtein", "category": "macro", "indent": 1 },
+    { "key": "totalSugars", "label": "Total Sugars", "unit": "g", "dv": null, "tier": "carbProtein", "category": "macro", "indent": 1 },
+    { "key": "addedSugars", "label": "Added Sugars", "unit": "g", "dv": 50, "tier": "carbProtein", "category": "macro", "indent": 2, "includesPrefix": true },
+    { "key": "protein", "label": "Protein", "unit": "g", "dv": 50, "tier": "carbProtein", "category": "macro", "bold": true, "omitDvByDefault": true },
+    { "key": "vitaminD", "label": "Vitamin D", "unit": "mcg", "dv": 20, "tier": "vitD", "category": "micro" },
+    { "key": "calcium", "label": "Calcium", "unit": "mg", "dv": 1300, "tier": "calcium", "category": "micro" },
+    { "key": "iron", "label": "Iron", "unit": "mg", "dv": 18, "tier": "iron", "category": "micro" },
+    { "key": "potassium", "label": "Potassium", "unit": "mg", "dv": 4700, "tier": "potassium", "category": "micro" }
+  ],
+  "roundingReference": [
+    { "tier": "calories", "nutrient": "Calories", "rule": "<5 -> 0; 5-50 -> nearest 5; >50 -> nearest 10" },
+    { "tier": "fat", "nutrient": "Total, Saturated & Trans Fat", "rule": "<0.5g -> 0g; 0.5g to <5g -> nearest 0.5g; >=5g -> nearest 1g" },
+    { "tier": "cholesterol", "nutrient": "Cholesterol", "rule": "<2mg -> 0mg; 2-5mg -> less than 5mg; >5mg -> nearest 5mg" },
+    { "tier": "sodium", "nutrient": "Sodium", "rule": "<5mg -> 0mg; 5-140mg -> nearest 5mg; >140mg -> nearest 10mg" },
+    { "tier": "carbProtein", "nutrient": "Carb, Fiber, Sugars & Protein", "rule": "<0.5g -> 0g; 0.5g to <1g -> less than 1g; >=1g -> nearest 1g" },
+    { "tier": "vitD", "nutrient": "Vitamin D (Quantitative)", "rule": "Nearest 0.1 mcg (<0.05 mcg -> 0 mcg)" },
+    { "tier": "calcium", "nutrient": "Calcium (Quantitative)", "rule": "Nearest 10 mg (<5 mg -> 0 mg)" },
+    { "tier": "iron", "nutrient": "Iron (Quantitative)", "rule": "Nearest 0.1 mg (<0.05 mg -> 0 mg)" },
+    { "tier": "potassium", "nutrient": "Potassium (Quantitative, 2020 FDA Guidance)", "rule": "Nearest 10 mg (<5 mg -> 0 mg)" },
+    { "tier": "macroDv", "nutrient": "Macro % Daily Value", "rule": "Unrounded input / DV, nearest 1% (0% if declared amount is 0; never capped at 100%)" },
+    { "tier": "microDv", "nutrient": "Vitamin & Mineral %DV", "rule": "<2% -> 0%; <=10% -> nearest 2%; >10%-50% -> nearest 5%; >50% -> nearest 10%" }
+  ]
+}

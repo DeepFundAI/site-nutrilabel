@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV FDA Nutrition Labels for Avery 5163 & 4x6 Thermal</title>
+  <meta name="description" content="Convert up to 100 food CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal FDA nutrition label PDFs offline.">
+  <link rel="canonical" href="https://nutrilabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV FDA Nutrition Labels for Avery 5163 & 4x6 Thermal">
+  <meta property="og:description" content="Convert up to 100 food CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal FDA nutrition label PDFs offline.">
+  <meta property="og:url" content="https://nutrilabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV FDA Nutrition Labels for Avery 5163 & 4x6 Thermal">
+  <meta name="twitter:description" content="Convert up to 100 food CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal FDA nutrition label PDFs offline.">
+  <meta name="twitter:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/nutrilabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NutriLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://nutrilabel.deepfundai.com/batch-csv/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Convert up to 100 food CSV rows locally into print-ready US Letter Avery 5163, Avery 5164, or multi-page 4x6 thermal FDA nutrition label PDFs offline."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">NL</span>
+        <span>
+          <span class="brand-title">NutriLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 101.9 &amp; FASTER Act Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">Label Workbench</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="../fda-2020-guide/">FDA 2020 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>100-Row Offline CSV to Avery 5163 / 5164 &amp; 4&quot;x6&quot; Thermal Studio</h1>
+        <p>100% Client-Side · Zero Recipe Upload · Convert up to 100 food SKUs locally into print-ready US Letter or Thermal Roll vector PDFs.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">Up to 100 Rows Free</span>
+        <span class="badge neutral">Avery 5163 (10-Up)</span>
+        <span class="badge neutral">Avery 5164 (6-Up)</span>
+        <span class="badge warn">4&quot; x 6&quot; Thermal Roll</span>
+      </div>
+    </section>
+
+    <div class="card">
+      <h2 class="card-title">1. Shared Brand &amp; Manufacturer US Address <span class="muted-txt">Isolated header: editing live-merges without clearing CSV queue</span></h2>
+      <div class="form-grid-3">
+        <label class="field">Brand Prefix (Optional) <input id="inp-shared-brand" type="text" placeholder="e.g., Suncrest Kitchen"></label>
+        <label class="field">Manufacturer / Distributor <input id="inp-shared-dist" type="text" value="Hearthstone Cottage Foods LLC"></label>
+        <label class="field">US Address (City, State, ZIP) <input id="inp-shared-addr" type="text" value="412 Cedar St, Portland, OR 97204"></label>
+      </div>
+    </div>
+
+    <div class="grid-main">
+      <section>
+        <div class="card">
+          <h2 class="card-title">2. Sample CSV Datasets &amp; Offline Input</h2>
+          <div id="csv-sample-chips" class="chip-group"></div>
+          <div class="chip-group mt-10">
+            <button type="button" id="btn-download-template" class="btn">Download Safe CSV Template</button>
+            <label class="btn file-btn">Upload Local .CSV<input id="inp-upload-csv" type="file" accept=".csv,text/csv"></label>
+          </div>
+          <label class="field mt-10">CSV Data — Required Header Columns:<code class="inline-code">product_name, net_weight, format, servings_per_container, serving_size, calories, total_fat_g, sat_fat_g, trans_fat_g, cholesterol_mg, sodium_mg, total_carb_g, fiber_g, total_sugars_g, added_sugars_g, protein_g, vit_d_mcg, calcium_mg, iron_mg, potassium_mg, ingredients, copies</code>
+            <textarea id="csv-textarea" class="csv-box" spellcheck="false"></textarea>
+          </label>
+          <div class="chip-group mt-10">
+            <button type="button" id="btn-parse-csv" class="btn btn-primary">Validate &amp; Parse CSV</button>
+          </div>
+          <div id="batch-state-banner" class="status-line mt-10">Loading default sample batch...</div>
+          <ul id="batch-error-list" class="alert-list"></ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2 class="card-title">3. Print-Ready Vector PDF Export <span id="batch-count-badge" class="badge">0 labels</span></h2>
+          <div class="export-grid">
+            <button type="button" id="btn-batch-5163" class="btn btn-primary span-full">Export Avery 5163 PDF (US Letter 10-Up, 4&quot;x2&quot;)</button>
+            <button type="button" id="btn-batch-5164" class="btn btn-primary span-full">Export Avery 5164 PDF (US Letter 6-Up, 4&quot;x3.33&quot;)</button>
+            <button type="button" id="btn-batch-4x6" class="btn btn-dark span-full">Export Multi-Page 4&quot; x 6&quot; Thermal Roll PDF</button>
+          </div>
+          <div id="batch-export-status" class="status-line mt-10">Validate CSV to unlock Avery 5163, Avery 5164 &amp; 4&quot;x6&quot; Thermal exports.</div>
+          <div class="sub-label">First Label Live Preview (with Shared Header)</div>
+          <div id="batch-first-preview" class="svg-stage"></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Parsed Batch Queue <span class="muted-txt">Verified FDA rounded calories, format &amp; FASTER Act allergens</span></h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>Row</th><th>Merged Product Name</th><th>Format</th><th>Calories</th><th>Detected Allergens</th><th>Copies</th><th>Distributor</th></tr>
+          </thead>
+          <tbody id="batch-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+    <div>NutriLabel Local v1.0.1 · 100% Client-Side · Zero Recipe Upload · Zero Login · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs?v=1.0.1"></script>
+</body>
+</html>

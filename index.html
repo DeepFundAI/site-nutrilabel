@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>NutriLabel Local | US FDA 21 CFR 101.9 Nutrition Label Maker</title>
+  <meta name="description" content="100% client-side US FDA 21 CFR 101.9 Nutrition Facts and FASTER Act 9-allergen generator with Dual-Column math and US Letter or 4x6 thermal vector PDF.">
+  <link rel="canonical" href="https://nutrilabel.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NutriLabel Local | US FDA 21 CFR 101.9 Nutrition Label Maker">
+  <meta property="og:description" content="100% client-side US FDA 21 CFR 101.9 Nutrition Facts and FASTER Act 9-allergen generator with Dual-Column math and US Letter or 4x6 thermal vector PDF.">
+  <meta property="og:url" content="https://nutrilabel.deepfundai.com/">
+  <meta property="og:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NutriLabel Local | US FDA 21 CFR 101.9 Nutrition Label Maker">
+  <meta name="twitter:description" content="100% client-side US FDA 21 CFR 101.9 Nutrition Facts and FASTER Act 9-allergen generator with Dual-Column math and US Letter or 4x6 thermal vector PDF.">
+  <meta name="twitter:image" content="https://nutrilabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/nutrilabel.css?v=1.0.1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NutriLabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.1","url":"https://nutrilabel.deepfundai.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"100% client-side US FDA 21 CFR 101.9 Nutrition Facts and FASTER Act 9-allergen generator with Dual-Column math and US Letter or 4x6 thermal vector PDF."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="./">
+        <span class="brand-mark">NL</span>
+        <span>
+          <span class="brand-title">NutriLabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 101.9 &amp; FASTER Act Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill active" href="./">Label Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="./fda-2020-guide/">FDA 2020 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclaimer-strip" role="note">Compliance Boundary: Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>US FDA 21 CFR 101.9 Nutrition Facts &amp; 9-Allergen Workbench</h1>
+        <p>100% Client-Side · Zero Recipe Upload · Exact 2020 %DV rounding, Dual-Column scaling, FASTER Act 9 allergens &amp; US Letter / 4&quot;x6&quot; vector PDF.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">100% Client-Side · Zero Recipe Upload</span>
+        <span class="badge neutral">21 CFR 101.9(c)</span>
+        <span class="badge warn">FASTER Act 9 Allergens</span>
+      </div>
+    </section>
+
+    <div class="grid-main">
+      <section aria-label="Nutrition Label Editor">
+        <div class="card">
+          <h2 class="card-title">1. US Cottage-Food &amp; DTC Presets <span class="muted-txt">12 realistic presets (full state reset)</span></h2>
+          <div id="preset-chips" class="chip-group"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">2. FDA Label Format &amp; Product Details</h2>
+          <div id="format-chips" class="chip-group">
+            <button type="button" class="chip active" data-format="standard-vertical">Standard Vertical</button>
+            <button type="button" class="chip" data-format="dual-column">Dual-Column (200%-300% RACC)</button>
+            <button type="button" class="chip" data-format="tabular-horizontal">Tabular Horizontal</button>
+            <button type="button" class="chip" data-format="linear-string">Linear (String)</button>
+          </div>
+          <div class="form-grid mt-10">
+            <label class="field span-full">Product Name <input id="inp-name" type="text" placeholder="e.g., Artisan Country Sourdough Boule"></label>
+            <label class="field">Net Weight / Volume <input id="inp-netweight" type="text" placeholder="e.g., Net Wt. 12 oz (340g)"></label>
+            <label class="field">Serving Size <input id="inp-servingsize" type="text" placeholder="e.g., 1 slice (57g)"></label>
+            <label class="field">Servings Per Container <input id="inp-servings" type="number" step="0.5" min="0.5" max="999"></label>
+            <label class="field">Manufacturer / Distributor Name <input id="inp-dist-name" type="text" placeholder="e.g., Hearthstone Micro-Bakery LLC"></label>
+            <label class="field span-full">US Street Address (City, State, ZIP) <input id="inp-dist-addr" type="text" placeholder="e.g., 412 Cedar St, Portland, OR 97204"></label>
+          </div>
+          <div class="check-row">
+            <label class="check-label"><input id="chk-about" type="checkbox"> Prefix &quot;about&quot; on servings</label>
+            <label class="check-label"><input id="chk-protein-dv" type="checkbox"> Show Protein %DV (optional)</label>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">3. Unrounded Per-Serving Nutrients <span class="muted-txt">21 CFR 101.9(c) exact rounding</span></h2>
+          <div class="form-grid-3" id="nutrient-inputs"></div>
+          <div id="validation-box" class="mt-8"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">4. Ingredients &amp; FASTER Act 9-Allergen Scanner <span class="muted-txt">Includes Sesame · Coconut, Chestnut &amp; Hickory excluded (FDA Jan 2025 Ed. 5)</span></h2>
+          <label class="field">Ingredients Statement
+            <textarea id="inp-ingredients" placeholder="Enter ingredients in descending order of predominance by weight..."></textarea>
+          </label>
+          <div id="allergen-highlight-box" class="highlight-box" aria-label="Highlighted Allergen Terms"></div>
+          <div id="contains-preview" class="contains-preview"></div>
+          <div id="allergen-notices" class="mt-8"></div>
+          <div class="sub-label">Manual Allergen Override (9 US Major Food Allergens)</div>
+          <div id="manual-allergen-chips" class="chip-group"></div>
+        </div>
+      </section>
+
+      <aside class="sticky-col" aria-label="Live Preview and Local Export">
+        <div class="card">
+          <h2 class="card-title">Live Vector Packaging Preview <span id="preview-badge" class="badge">Standard Vertical</span></h2>
+          <div id="svg-preview-box" class="svg-stage"></div>
+          <div class="export-grid mt-12">
+            <button type="button" id="btn-export-pdf" class="btn btn-primary span-full">Download US Letter Calibration Proof PDF (0-6 in Ruler)</button>
+            <button type="button" id="btn-export-thermal" class="btn btn-dark span-full">Download 4&quot; x 6&quot; Thermal Label PDF (288 x 432 pt)</button>
+            <button type="button" id="btn-export-svg" class="btn">Download Vector SVG</button>
+            <button type="button" id="btn-export-png" class="btn">Download 300 DPI PNG</button>
+            <button type="button" id="btn-export-json" class="btn">Export JSON Backup</button>
+            <label class="btn file-btn">Import JSON Backup<input id="inp-import-json" type="file" accept=".json,application/json"></label>
+          </div>
+          <div id="export-status" class="status-line mt-10">Ready. All FDA rounding, allergen scanning, SVG, PNG &amp; PDF exports run 100% locally.</div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">Live FDA Rounding &amp; %DV Audit <span class="muted-txt">Unrounded -&gt; Declared</span></h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr id="audit-head"></tr></thead>
+              <tbody id="audit-rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Client-side prepress formatting tool only. Does not replace laboratory nutrient analysis or FDA regulatory review.</div>
+    <div>NutriLabel Local v1.0.1 · 100% Client-Side · Zero Recipe Upload · Zero Login · Zero Cookies</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs?v=1.0.1"></script>
+</body>
+</html>
